@@ -6,7 +6,7 @@
 
 ## Requirements
 * Ruby 4.0.10 (ref: [.ruby-version](.ruby-version) )
-* Node.js 26.13.1 (ref: [.node-version](.node-version) )
+* Node.js 26.15.0 (ref: [.node-version](.node-version) )
 * MySQL
 
 ## Getting Started
